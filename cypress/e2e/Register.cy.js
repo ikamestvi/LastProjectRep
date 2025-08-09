@@ -126,3 +126,6 @@ describe('Register user', () => {
     cy.get(fixData.successfulLoginAssertion).should('have.text', fixData.myProfileLogin);
   })
 })
+
+
+
